@@ -1,1 +1,1 @@
-{"name": "SF2 PLAYER", "version": "1.2.1", "author": "OpenCode", "description": "SoundFont2 instrument with preset menu, media browser, Editor upload, master FX and TinySoundFont", "license": "Apache-2.0 AND MIT", "stage": {"w": 960, "h": 540}}
+{"name": "SF2 PLAYER", "version": "1.2.1", "author": "Kester Simm", "description": "SoundFont2 instrument with preset menu, media browser, Editor upload, master FX and TinySoundFont", "license": "Apache-2.0 AND MIT", "stage": {"w": 960, "h": 540}}

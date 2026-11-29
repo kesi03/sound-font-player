@@ -1,0 +1,11 @@
+{
+  "what": "A SoundFont 2 player for VIBE FM built on TinySoundFont: browse fonts on host media or upload one from the Editor, choose presets from the device, and shape the sound with eight master effects and a large stage view.",
+  "author": "Kester Simm",
+  "kinds": [
+    "synth"
+  ],
+  "cheat": "https://github.com/kesi03/sound-font-player/blob/master/sound-font-player.cheat.html",
+  "image": "docs/card.png",
+  "color": "#42A5F5",
+  "sounds": "none - all synthesised by the fallback voice; SoundFont 2 files are loaded from host media or the Editor and are not bundled"
+}
